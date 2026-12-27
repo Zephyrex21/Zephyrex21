@@ -60,11 +60,11 @@ I'm exploring **AI/ML engineering, data science and software engineering interns
 <p><a href="https://github.com/Zephyrex21/echo-ai-portfolio">Repository</a> · <a href="https://echo-ai-portfolio.vercel.app/">Live</a> · <a href="https://github.com/Zephyrex21/echo-ai-portfolio/blob/main/README.md">Engineering evidence</a></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Zephyrex21/vision-interpretability-studio">Vision Interpretability Studio</a></h3>
-<p>Six browser-side vision explainability techniques, including Grad-CAM++, occlusion and feature inspection.</p>
-<p><strong>88.2% Imagenette validation accuracy · 57 web tests</strong></p>
-<p><sub>PyTorch · ONNX Runtime Web · TensorFlow.js</sub></p>
-<p><a href="https://github.com/Zephyrex21/vision-interpretability-studio">Repository</a> · <a href="https://vision-interpretability-studio.vercel.app/">Live</a> · <a href="https://github.com/Zephyrex21/vision-interpretability-studio/blob/main/CASE_STUDY.md">Engineering evidence</a></p>
+<h3><a href="https://github.com/Zephyrex21/urban-heat-mitigation">HeatWatch India</a></h3>
+<p>Geospatial machine learning for urban heat analysis, SHAP-based explanations and cooling-intervention simulations.</p>
+<p><strong>20 Indian cities · Leave-cities-out evaluation</strong></p>
+<p><sub>Python · XGBoost · SHAP · FastAPI · React</sub></p>
+<p><a href="https://github.com/Zephyrex21/urban-heat-mitigation">Repository</a> · <a href="https://urban-heat-mitigation-mu.vercel.app/">Live</a> · <a href="https://github.com/Zephyrex21/urban-heat-mitigation#model--evaluation">Engineering evidence</a></p>
 </td>
 </tr>
 <tr>
@@ -109,7 +109,6 @@ I'm exploring **AI/ML engineering, data science and software engineering interns
 | :--- | :--- |
 | [KAIRA](https://github.com/Zephyrex21/kaira-ai-agent) | Multimodal desktop agent with live voice, structured tools, persistent memory and local automation (active development). |
 | [Context Engineering Toolkit](https://github.com/Zephyrex21/context-engineering-toolkit) | Context selection, compression, summarization and evaluation; 93 documented tests. |
-| [HeatWatch India](https://github.com/Zephyrex21/urban-heat-mitigation) · [Live](https://urban-heat-mitigation-mu.vercel.app/) | XGBoost and SHAP-based urban heat analysis across 20 Indian cities; ISRO BAH 2026 submission. |
 | [SYNTRA](https://github.com/Zephyrex21/dev-tools-suite) · [Live](https://dev-tools-suite-xi.vercel.app/) | A client-side workspace with 160 developer, design, data and security utilities. |
 | [UpStream](https://github.com/Zephyrex21/github-contribution-radar) · [Live](https://github-contribution-radar.vercel.app/) | GitHub issue discovery, explainable matching and contribution tracking. |
 | [RouteLab](https://github.com/Zephyrex21/routelab-network-routing-simulator) · [Live](https://routelab-network-routing-simulator.vercel.app/) | Network routing algorithms, topology simulation, routing comparison and failure labs. |
