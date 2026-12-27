@@ -27,7 +27,7 @@ I'm exploring **AI/ML engineering, data science and software engineering interns
 <tr>
 <td align="center" width="33%"><strong>450+</strong><br><sub>DSA problems solved</sub></td>
 <td align="center" width="33%"><strong>2</strong><br><sub>NPTEL certifications</sub></td>
-<td align="center" width="33%"><strong>2028</strong><br><sub>NSUT graduation</sub></td>
+<td align="center" width="33%"><strong>7.4/10</strong><br><sub>Current CGPA</sub></td>
 </tr>
 </table>
 </div>
