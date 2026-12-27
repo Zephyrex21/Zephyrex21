@@ -1,91 +1,36 @@
-<svg width="1180" height="300" viewBox="0 0 1180 300" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#0A101F"/>
-    <stop offset="55%" stop-color="#0D1424"/>
-    <stop offset="100%" stop-color="#0A101F"/>
-  </linearGradient>
-  <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#22D3EE"/>
-    <stop offset="100%" stop-color="#A78BFA"/>
-  </linearGradient>
-  <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-    <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.06"/>
-    <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
-  </linearGradient>
-  <clipPath id="roundedClip">
-    <rect x="0" y="0" width="1180" height="300" rx="14"/>
-  </clipPath>
-  <clipPath id="nameClip">
-    <rect id="nameClipRect" x="46" y="106" width="0" height="58">
-      <animate attributeName="width" from="0" to="452" dur="1.4s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
-    </rect>
-  </clipPath>
-</defs>
-
-<g clip-path="url(#roundedClip)">
-  <rect x="0" y="0" width="1180" height="300" fill="url(#bgGrad)"/>
-  <rect x="0" y="0" width="1180" height="300" fill="none" stroke="#22D3EE" stroke-opacity="0.18" stroke-width="1.5"/>
-
-  <!-- moving scanline -->
-  <rect x="0" y="-120" width="1180" height="120" fill="url(#scanGrad)">
-    <animate attributeName="y" from="-120" to="300" dur="6s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- title bar -->
-  <rect x="0" y="0" width="1180" height="42" fill="#0D1424"/>
-  <line x1="0" y1="42" x2="1180" y2="42" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="1"/>
-  <circle cx="26" cy="21" r="6" fill="#FF5F57"/>
-  <circle cx="46" cy="21" r="6" fill="#FEBC2E"/>
-  <circle cx="66" cy="21" r="6" fill="#28C840"/>
-  <text x="522.8" y="26" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" font-weight="400" fill="#5B6478" textLength="134.4" lengthAdjust="spacingAndGlyphs" >saurabh.sh — zsh</text>
-
-  <!-- LIVE pill -->
-  <g>
-    <rect x="1062" y="11" width="82" height="22" rx="11" fill="#0A101F" stroke="#10B981" stroke-opacity="0.4"/>
-    <circle cx="1080" cy="22" r="4" fill="#10B981">
-      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
-    </circle>
-    <text x="1090" y="27" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="600" fill="#10B981" textLength="28.8" lengthAdjust="spacingAndGlyphs" >LIVE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="270" viewBox="0 0 1180 270" role="img" aria-labelledby="title desc">
+  <title id="title">Saurabh Raj Shekhar</title>
+  <desc id="desc">AI Engineering, Applied Machine Learning and Software Systems. NSUT Delhi, Class of 2028.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A101F"/><stop offset="1" stop-color="#131C32"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#64748B" stroke-opacity=".12"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1178" height="268" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1180" height="270" fill="url(#surface)"/>
+    <rect width="1180" height="43" fill="#101827"/>
+    <path d="M0 43H1180" stroke="#26344C"/>
+    <g><circle cx="27" cy="21.5" r="5.5" fill="#FF5F57"/><circle cx="46" cy="21.5" r="5.5" fill="#EAB308"/><circle cx="65" cy="21.5" r="5.5" fill="#22C55E"/></g>
+    <rect x="780" y="44" width="400" height="226" fill="url(#grid)" opacity=".7"/>
+    <g fill="none" stroke="#64748B" stroke-width="1.3" opacity=".46">
+      <path d="M827 152L900 87 984 121 1084 82M827 152L900 202 984 121 1094 192M900 87L900 202M984 121L1084 82 1094 192 984 121"/>
+      <circle cx="984" cy="121" r="41" opacity=".35"/><circle cx="984" cy="121" r="64" opacity=".18"/>
+    </g>
+    <g fill="#38BDF8">
+      <circle cx="827" cy="152" r="5" opacity=".7"/><circle cx="900" cy="87" r="5" opacity=".68"/><circle cx="900" cy="202" r="5" opacity=".68"/><circle cx="984" cy="121" r="8"/><circle cx="1084" cy="82" r="5" opacity=".62"/><circle cx="1094" cy="192" r="5" opacity=".62"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+      <text x="590" y="27" text-anchor="middle" font-size="14" fill="#94A3B8">saurabh.sh — profile</text>
+      <text x="45" y="84" font-size="16" fill="#38BDF8">$ whoami</text>
+      <text x="45" y="139" font-size="45" font-weight="700" letter-spacing="-1" fill="url(#name)">Saurabh Raj Shekhar</text>
+      <text x="45" y="179" font-size="20" font-weight="500" fill="#E2E8F0">AI Engineering · Applied ML · Software Systems</text>
+      <rect x="45" y="200" width="3" height="17" rx="1" fill="#38BDF8"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="2"/></rect>
+      <text x="60" y="214" font-size="16" fill="#94A3B8">Building systems that show their work.</text>
+      <path d="M45 232H1135" stroke="#26344C"/>
+      <text x="45" y="253" font-size="13" fill="#94A3B8">github.com/Zephyrex21</text>
+      <text x="1135" y="253" text-anchor="end" font-size="13" fill="#94A3B8">NSUT DELHI · CLASS OF 2028</text>
+    </g>
   </g>
-
-  <!-- prompt line 1 -->
-  <text x="46" y="90" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" font-weight="400" fill="#5B6478" textLength="72.0" lengthAdjust="spacingAndGlyphs" >$ whoami</text>
-
-  <!-- typed name -->
-  <g clip-path="url(#nameClip)">
-    <text x="46" y="140" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="34" font-weight="700" fill="url(#titleGrad)" textLength="387.6" lengthAdjust="spacingAndGlyphs" >Saurabh Raj Shekhar</text>
-  </g>
-  <rect x="46" y="112" width="3" height="34" fill="#22D3EE">
-    <animate attributeName="x" from="46" to="498" dur="1.4s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
-    <animate attributeName="opacity" values="1;0;1" dur="0.8s" begin="1.7s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- role line, fades in after typing completes -->
-  <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.9s" fill="freeze"/>
-    <text x="46" y="178" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" font-weight="500" fill="#94A3B8" textLength="508.8" lengthAdjust="spacingAndGlyphs" >Full-Stack Developer · CSE (Data Science), NSUT Delhi</text>
-  </g>
-
-  <!-- cycling tagline -->
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.30;0.35" dur="9s" begin="2.6s" repeatCount="indefinite"/>
-    <text x="46" y="224" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" font-weight="500" fill="#10B981" textLength="423.0" lengthAdjust="spacingAndGlyphs" >$ building AI/ML systems for real-world impact_</text>
-  </g>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.30;0.35" dur="9s" begin="5.6s" repeatCount="indefinite"/>
-    <text x="46" y="224" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" font-weight="500" fill="#A78BFA" textLength="459.0" lengthAdjust="spacingAndGlyphs" >$ shipping full-stack apps with React + TypeScript_</text>
-  </g>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.30;0.35" dur="9s" begin="8.6s" repeatCount="indefinite"/>
-    <text x="46" y="224" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="15" font-weight="500" fill="#22D3EE" textLength="405.0" lengthAdjust="spacingAndGlyphs" >$ solving DSA problems, one commit at a time_</text>
-  </g>
-
-  <!-- bottom divider + handle -->
-  <line x1="46" y1="256" x2="1134" y2="256" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1"/>
-  <text x="46" y="280" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" font-weight="400" fill="#5B6478" textLength="163.8" lengthAdjust="spacingAndGlyphs" >github.com/Zephyrex21</text>
-  <text x="1071.6" y="280" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" font-weight="400" fill="#5B6478" textLength="62.4" lengthAdjust="spacingAndGlyphs" >NSUT '28</text>
-
-</g>
+  <rect x=".75" y=".75" width="1178.5" height="268.5" rx="15" fill="none" stroke="#26344C" stroke-width="1.5"/>
 </svg>
