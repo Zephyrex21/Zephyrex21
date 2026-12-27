@@ -1,36 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="270" viewBox="0 0 1180 270" role="img" aria-labelledby="title desc">
-  <title id="title">Saurabh Raj Shekhar</title>
-  <desc id="desc">AI Engineering, Applied Machine Learning and Software Systems. NSUT Delhi, Class of 2028.</desc>
-  <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAFC"/><stop offset="1" stop-color="#E8EEF9"/></linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0E7490"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#64748B" stroke-opacity=".12"/></pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="1178" height="268" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1180" height="270" fill="url(#surface)"/>
-    <rect width="1180" height="43" fill="#F1F5F9"/>
-    <path d="M0 43H1180" stroke="#CBD5E1"/>
-    <g><circle cx="27" cy="21.5" r="5.5" fill="#FF5F57"/><circle cx="46" cy="21.5" r="5.5" fill="#EAB308"/><circle cx="65" cy="21.5" r="5.5" fill="#22C55E"/></g>
-    <rect x="780" y="44" width="400" height="226" fill="url(#grid)" opacity=".7"/>
-    <g fill="none" stroke="#64748B" stroke-width="1.3" opacity=".46">
-      <path d="M827 152L900 87 984 121 1084 82M827 152L900 202 984 121 1094 192M900 87L900 202M984 121L1084 82 1094 192 984 121"/>
-      <circle cx="984" cy="121" r="41" opacity=".35"/><circle cx="984" cy="121" r="64" opacity=".18"/>
-    </g>
-    <g fill="#0E7490">
-      <circle cx="827" cy="152" r="5" opacity=".7"/><circle cx="900" cy="87" r="5" opacity=".68"/><circle cx="900" cy="202" r="5" opacity=".68"/><circle cx="984" cy="121" r="8"/><circle cx="1084" cy="82" r="5" opacity=".62"/><circle cx="1094" cy="192" r="5" opacity=".62"/>
-    </g>
-    <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
-      <text x="590" y="27" text-anchor="middle" font-size="14" fill="#475569">saurabh.sh — profile</text>
-      <text x="45" y="84" font-size="16" fill="#0E7490">$ whoami</text>
-      <text x="45" y="139" font-size="45" font-weight="700" letter-spacing="-1" fill="url(#name)">Saurabh Raj Shekhar</text>
-      <text x="45" y="179" font-size="20" font-weight="500" fill="#1E293B">AI Engineering · Applied ML · Software Systems</text>
-      <rect x="45" y="200" width="3" height="17" rx="1" fill="#0E7490"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="2"/></rect>
-      <text x="60" y="214" font-size="16" fill="#475569">Building systems that show their work.</text>
-      <path d="M45 232H1135" stroke="#CBD5E1"/>
-      <text x="45" y="253" font-size="13" fill="#475569">github.com/Zephyrex21</text>
-      <text x="1135" y="253" text-anchor="end" font-size="13" fill="#475569">NSUT DELHI · CLASS OF 2028</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="326" viewBox="0 0 1180 326" role="img" aria-labelledby="title desc">
+<title id="title">Saurabh Raj Shekhar</title>
+<desc id="desc">AI engineering, applied machine learning and software systems; NSUT Delhi, class of 2028. A slowly animated abstract orbital network.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAFC"/><stop offset="1" stop-color="#E8EEFA"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#A5B4FC" stop-opacity=".32"/><stop offset=".55" stop-color="#4263CB" stop-opacity=".09"/><stop offset="1" stop-color="#4263CB" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sphere" cx=".35" cy=".3" r=".8"><stop stop-color="#FFFFFF" stop-opacity=".97"/><stop offset=".28" stop-color="#0E7490" stop-opacity=".75"/><stop offset="1" stop-color="#4263CB" stop-opacity=".12"/></radialGradient>
+  <linearGradient id="titleGradient" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#095D84"/><stop offset=".49" stop-color="#3449A9"><animate attributeName="offset" values=".49;.72;.32;.49" dur="11s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#6C40BD"/></linearGradient>
+  <linearGradient id="accentLine"><stop stop-color="#0369A1" stop-opacity="0"/><stop offset=".4" stop-color="#0369A1" stop-opacity=".85"/><stop offset=".75" stop-color="#5B46D8" stop-opacity=".7"/><stop offset="1" stop-color="#5B46D8" stop-opacity="0"/></linearGradient>
+  <pattern id="dotField" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#91A4C6" opacity=".32"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="1178" height="324" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1180" height="326" fill="url(#bg)"/>
+  <ellipse cx="960" cy="175" rx="250" ry="205" fill="url(#halo)"><animate attributeName="rx" values="250;275;250" dur="8s" repeatCount="indefinite"/></ellipse>
+  <rect x="756" y="47" width="424" height="240" fill="url(#dotField)" opacity=".62"/>
+  <g transform="translate(0 -8) translate(959 175) scale(.85) translate(-959 -175)">
+  <g fill="none" stroke="#91A4C6" opacity=".22">
+    <path d="M756 69H810L838 97M756 261H820L849 232M1090 68H1135V112M1083 271H1135V228"/>
+    <circle cx="959" cy="175" r="121"/>
+    <circle cx="959" cy="175" r="104" stroke-dasharray="2 9"/>
   </g>
-  <rect x=".75" y=".75" width="1178.5" height="268.5" rx="15" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <g transform="translate(959 175)" fill="none" stroke="#0E7490">
+    <g opacity=".43"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      <circle r="118" stroke-dasharray="62 220 24 436" stroke-width="1.4"/>
+      <path d="M0 -129V-122M129 0H122M0 129V122M-129 0H-122" stroke-width="2"/>
+    </g>
+    <circle r="48" opacity=".35"/>
+    <circle r="57" opacity=".23"><animate attributeName="r" values="52;78;52" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;.04;.4" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="none" stroke="#6982B8" stroke-width="1.5" opacity=".63">
+    <path d="M831 175 C831 110 1087 110 1087 175 C1087 240 831 240 831 175"/>
+<path d="M880 96 C935 42 1094 205 1038 251 C983 305 824 142 880 96"/>
+<path d="M880 251 C824 205 983 42 1038 96 C1094 142 935 305 880 251"/>
+  </g>
+  <g fill="none" stroke="url(#accentLine)" stroke-width="2" opacity=".75">
+    <path d="M831 175 C831 110 1087 110 1087 175 C1087 240 831 240 831 175" pathLength="502" stroke-dasharray="42 460"><animate attributeName="stroke-dashoffset" from="0" to="-502" dur="7s" repeatCount="indefinite"/></path>
+<path d="M880 96 C935 42 1094 205 1038 251 C983 305 824 142 880 96" pathLength="502" stroke-dasharray="42 460"><animate attributeName="stroke-dashoffset" from="0" to="-502" dur="9s" repeatCount="indefinite"/></path>
+<path d="M880 251 C824 205 983 42 1038 96 C1094 142 935 305 880 251" pathLength="502" stroke-dasharray="42 460"><animate attributeName="stroke-dashoffset" from="0" to="-502" dur="11s" repeatCount="indefinite"/></path>
+  </g>
+  <circle cx="959" cy="175" r="43" fill="url(#halo)" opacity=".9"/>
+  <circle cx="959" cy="175" r="29" fill="url(#sphere)" stroke="#0E7490" stroke-width="1.1"/>
+  <circle cx="950" cy="166" r="5" fill="#FFFFFF" opacity=".81"/>
+  <g><circle cx="831" cy="175" r="8" fill="#0E7490" opacity=".13"><animate attributeName="r" values="7;12;7" dur="4s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".13;.03;.13" dur="4s" begin="0s" repeatCount="indefinite"/></circle><circle cx="831" cy="175" r="4" fill="#0E7490"/></g><g><circle cx="1087" cy="175" r="8" fill="#0E7490" opacity=".13"><animate attributeName="r" values="7;12;7" dur="4s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".13;.03;.13" dur="4s" begin="1s" repeatCount="indefinite"/></circle><circle cx="1087" cy="175" r="4" fill="#0E7490"/></g><g><circle cx="880" cy="96" r="8" fill="#0E7490" opacity=".13"><animate attributeName="r" values="7;12;7" dur="4s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".13;.03;.13" dur="4s" begin="2s" repeatCount="indefinite"/></circle><circle cx="880" cy="96" r="4" fill="#0E7490"/></g><g><circle cx="1038" cy="251" r="8" fill="#0E7490" opacity=".13"><animate attributeName="r" values="7;12;7" dur="4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".13;.03;.13" dur="4s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="1038" cy="251" r="4" fill="#0E7490"/></g><g><circle cx="880" cy="251" r="8" fill="#0E7490" opacity=".13"><animate attributeName="r" values="7;12;7" dur="4s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".13;.03;.13" dur="4s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="880" cy="251" r="4" fill="#0E7490"/></g><g><circle cx="1038" cy="96" r="8" fill="#0E7490" opacity=".13"><animate attributeName="r" values="7;12;7" dur="4s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".13;.03;.13" dur="4s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="1038" cy="96" r="4" fill="#0E7490"/></g>
+  <circle r="3.3" fill="#FFFFFF" opacity="0"><animateMotion dur="7s" begin="0s" repeatCount="indefinite" rotate="auto" path="M831 175 C831 110 1087 110 1087 175 C1087 240 831 240 831 175"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.86;1" dur="7s" begin="0s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#5B46D8" opacity="0"><animateMotion dur="9s" begin="1s" repeatCount="indefinite" rotate="auto" path="M880 96 C935 42 1094 205 1038 251 C983 305 824 142 880 96"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.86;1" dur="9s" begin="1s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#0E7490" opacity="0"><animateMotion dur="11s" begin="2s" repeatCount="indefinite" rotate="auto" path="M880 251 C824 205 983 42 1038 96 C1094 142 935 305 880 251"/><animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.12;.86;1" dur="11s" begin="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="0" y="0" width="1180" height="45" fill="#F5F7FC" opacity=".96"/>
+  <path d="M0 45H1180" stroke="#CFD9EB"/>
+  <rect x="0" y="44" width="1180" height="1.5" fill="url(#accentLine)" opacity=".52"/>
+  <circle cx="29" cy="22" r="5.5" fill="#FF625E"/><circle cx="48" cy="22" r="5.5" fill="#E9B739"/><circle cx="67" cy="22" r="5.5" fill="#2DCB78"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" fill="#4D607B">
+    <text x="590" y="27" text-anchor="middle" font-size="13.5">saurabh.sh — profile</text>
+    <text x="44" y="90" font-size="14" fill="#0369A1">$ whoami</text>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+    <text x="42" y="158" fill="url(#titleGradient)" letter-spacing="-1.9" font-size="57" font-weight="700">Saurabh Raj Shekhar</text>
+    <text x="45" y="198" fill="#17243B" font-weight="500" font-size="23" letter-spacing=".1">AI Engineering · Applied ML · Software Systems</text>
+    <rect x="45" y="224" width="3" height="21" rx="1.5" fill="#0E7490"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></rect>
+    <text x="59" y="240" fill="#4D607B" font-size="18">Building systems that show their work.</text>
+  </g>
+  <path d="M44 280H1136" stroke="#CFD9EB"/>
+  <path d="M44 280H310" stroke="url(#accentLine)" opacity=".8"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" fill="#4D607B" font-size="12.5">
+    <text x="44" y="305">github.com/Zephyrex21</text>
+    <text x="1136" y="305" text-anchor="end">NSUT DELHI · CLASS OF 2028</text>
+  </g>
+</g>
+<rect x=".75" y=".75" width="1178.5" height="324.5" rx="17" fill="none" stroke="#CFD9EB" stroke-width="1.5"/>
 </svg>
