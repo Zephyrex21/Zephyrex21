@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-    <img src="./banner-dark.svg" width="100%" alt="Saurabh Raj Shekhar — AI engineering, applied machine learning and software systems">
+    <source media="(prefers-color-scheme: light)" srcset="./banner-orbit-light-v4.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-orbit-dark-v4.svg">
+    <img src="./banner-orbit-dark-v4.svg" width="100%" alt="Saurabh Raj Shekhar — AI engineering, applied machine learning and software systems">
   </picture>
   <br><br>
   <a href="https://saurabhraj.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
